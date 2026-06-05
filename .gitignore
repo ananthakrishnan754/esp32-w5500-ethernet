@@ -1,0 +1,7 @@
+build/
+sdkconfig
+*.o
+*.d
+*.su
+dependencies.lock
+managed_components/
